@@ -60,7 +60,6 @@ int main(){
 	    free(r);
 	    free(cv);
 	    free(s);
-	
 	    r = NULL;
 	    cv = NULL;
 	    s = NULL;
