@@ -1,0 +1,2 @@
+2. Viết chương trình cho phép thống kê số lần xuất hiện của các ký tự là chữ
+(‘A’..’Z’,’a’..’z’) trong một tập tin văn bản.
